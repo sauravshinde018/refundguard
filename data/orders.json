@@ -1,0 +1,11 @@
+[
+ {"order_id":"ORD-1001","email":"asha@example.com","delivered_days_ago":3,"items":[
+   {"sku":"EAR","name":"Earbuds","category":"electronics","price":2499},
+   {"sku":"KUR","name":"Kurta","category":"apparel","price":1299}]},
+ {"order_id":"ORD-1002","email":"asha@example.com","delivered_days_ago":2,"items":[
+   {"sku":"WAT","name":"Smartwatch","category":"electronics","price":8999}]},
+ {"order_id":"ORD-1003","email":"ravi@example.com","delivered_days_ago":40,"items":[
+   {"sku":"MIX","name":"Mixer","category":"home","price":3499}]},
+ {"order_id":"ORD-1004","email":"ravi@example.com","delivered_days_ago":1,"items":[
+   {"sku":"JKT","name":"Clearance jacket","category":"final_sale","price":899}]}
+]
